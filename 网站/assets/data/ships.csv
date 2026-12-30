@@ -1,0 +1,66 @@
+﻿id,name,en,country,type,year,disp_t,length_m,beam_m,speed_kn,power_shp,vls,arm,crew,note,confidence,url
+dreadnought,无畏号,HMS Dreadnought,英国,战列舰,1906,18420,160.6,25,21,23000,0,10×305 mm,700–810,全重炮+蒸汽轮机，无畏舰起点。,high,types/battleship/index.html
+iowa,衣阿华号,USS Iowa (BB-61),美国,战列舰,1943,57500,270,32.9,33,212000,0,9×406 mm,"约 2,700",航速 33 节的战列舰，参加过海湾战争。,high,types/battleship/index.html
+yamato,大和号,Yamato,日本,战列舰,1941,72800,263,38.9,27,150000,0,9×460 mm,"约 2,700",史上最大战列舰，1945 年被击沉。,high,types/battleship/index.html
+bismarck,俾斯麦号,Bismarck,德国,战列舰,1940,50300,251,36,30.1,150000,0,8×380 mm,"约 2,200",1941 年击沉胡德，三天后被围歼。,high,types/battleship/index.html
+hood,胡德号,HMS Hood,英国,战列巡洋舰,1920,47430,262,31.8,32,144000,0,8×381 mm,"约 1,400",当时世界最大军舰，1941 年殉爆沉没。,high,types/battlecruiser/index.html
+kongo,金刚号,Kongō,日本,战列巡洋舰,1913,36600,222,31,30,136000,0,8×356 mm,"约 1,200",日本第一艘战列巡洋舰，后改装为快速战列舰。,high,types/battlecruiser/index.html
+belfast,贝尔法斯特号,HMS Belfast,英国,巡洋舰,1938,11550,187,21.2,32,80000,0,12×152 mm,约 780,二战轻巡，现为伦敦博物馆舰。,high,types/cruiser/index.html
+ticonderoga,提康德罗加号,USS Ticonderoga (CG-47),美国,巡洋舰,1983,9800,173,16.8,32.5,80000,122,122 单元 Mk 41,约 400,宙斯盾巡洋舰首舰。,high,types/cruiser/index.html
+moskva,莫斯科号,Moskva,俄罗斯,巡洋舰,1983,11500,186,20.8,32,121000,16,16×P-1000,约 500,光荣级首舰，2022 年沉没。,high,types/cruiser/index.html
+kirov,基洛夫号,Kirov,俄罗斯,巡洋舰,1980,24300,252,28.5,32,140000,20,20×P-700,约 710,核动力重巡，吨位最大的巡洋舰。,high,types/cruiser/index.html
+fletcher,弗莱彻号,USS Fletcher (DD-445),美国,驱逐舰,1942,2500,114.8,12,36.5,60000,0,5×127 mm，10 具鱼雷管,约 330,二战美国驱逐舰标杆。,high,types/destroyer/index.html
+burke,阿利·伯克号,USS Arleigh Burke (DDG-51),美国,驱逐舰,1991,9700,155,20.1,30,100000,96,96 单元 Mk 41，1×127 mm,约 320,宙斯盾驱逐舰首舰。,high,types/destroyer/index.html
+nanchang,南昌号,Nanchang (101),中国,驱逐舰,2017,12000,180,20,30,100000,112,112 单元 VLS，1×130 mm,约 300,055 型首舰，吨位超过传统巡洋舰。,medium,types/destroyer/index.html
+duncan,邓肯号,HMS Duncan (D37),英国,驱逐舰,2013,8500,152,21.2,29,80000,48,48 单元 Sea Viper，1×114 mm,约 190,45 型防空驱逐舰。,high,types/destroyer/index.html
+perry,佩里号,USS Oliver Hazard Perry (FFG-7),美国,护卫舰,1977,4100,136,14,29,40000,32,1×76 mm，32 枚 SM-1,约 200,冷战护航护卫舰标准量产舰。,high,types/frigate/index.html
+xuzhou,徐州号,Xuzhou (530),中国,护卫舰,2008,4000,134,16,27,32000,32,32 单元 VLS，1×76 mm,约 190,054A 型首舰。,high,types/frigate/index.html
+aquitaine,阿基坦号,Aquitaine (D650),法国,护卫舰,2012,6000,142,20,27,44000,16,16 单元 Aster，1×76 mm,约 145,FREMM 法国型首舰。,high,types/frigate/index.html
+bengbu,蚌埠号,Bengbu (582),中国,轻型护卫舰,2013,1500,89,11.1,28,16000,0,4×YJ-83，1×76 mm,约 60,056 型，中国近海巡逻主力。,high,types/corvette/index.html
+braunschweig,布伦瑞克号,Braunschweig (F260),德国,轻型护卫舰,2008,1840,89,13.2,26,14000,0,4×RBS-15，1×76 mm,约 65,德国 K130 型，模块化近海作战。,high,types/corvette/index.html
+komar,科马尔号,Komar-class,苏联,导弹艇,1959,61,25.5,6.1,38,4000,0,2×P-15,约 17,第一型实战反舰导弹艇。,high,types/missile-boat/index.html
+osa,黄蜂号,Osa-class,苏联,导弹艇,1960,209,38.6,7.6,38,12000,0,4×P-15,约 30,冷战产量最大的导弹艇。,high,types/missile-boat/index.html
+type022,022 型,Type 022,中国,导弹艇,2004,220,42.6,12.2,38,16000,0,8×YJ-83,约 12,隐身双体导弹艇，近海狼群战术。,high,types/missile-boat/index.html
+pt109,PT-109,PT-109,美国,鱼雷艇,1942,56,24,6.3,41,4500,0,4 具 533 mm 鱼雷管,约 13,肯尼迪指挥的鱼雷艇，1943 年被撞沉。,high,types/torpedo-patrol/index.html
+cb90,CB90,CB90-class,瑞典,巡逻艇,1991,18,15.9,3.8,40,1400,0,12.7 mm 机枪/40 mm 榴弹,3+18,快速突击艇，可冲滩和载步兵。,high,types/torpedo-patrol/index.html
+argus,百眼巨人号,HMS Argus,英国,航空母舰,1918,15775,172.6,20.7,20,12000,0,约 20 架舰载机,约 400,第一艘全通甲板航母。,high,types/carrier/index.html
+akagi,赤城号,Akagi,日本,航空母舰,1927,36500,260.7,31.3,31,133000,0,约 60 架舰载机,"约 1,600",珍珠港突击主力，1942 年沉没。,high,types/carrier/index.html
+nimitz,尼米兹号,USS Nimitz (CVN-68),美国,航空母舰,1975,104000,333,40.8,31.5,,0,约 90 架舰载机,"约 5,000",核动力航母标杆。,high,types/carrier/index.html
+fujian,福建号,Fujian (18),中国,航空母舰,2022,80000,316,76,30,,0,约 60 架舰载机，3 部电磁弹射,"约 3,000",中国第一艘电磁弹射航母。,medium,types/carrier/index.html
+tarawa,塔拉瓦号,USS Tarawa (LHA-1),美国,两栖攻击舰,1976,40000,254,32.3,24,70000,0,30 架直升机，4 艘登陆艇,"约 2,000+1,700",第一型坞舱+全通甲板两攻。,high,types/amphibious-assault/index.html
+wasp,黄蜂号,USS Wasp (LHD-1),美国,两栖攻击舰,1989,41150,257,32,22,70000,0,20 架 F-35B/直升机,"约 1,100+1,900",F-35B 上舰后具备轻型航母能力。,high,types/amphibious-assault/index.html
+hainan,海南号,Hainan (31),中国,两栖攻击舰,2019,40000,237,36,23,,0,约 30 架直升机，3 艘气垫艇,"约 1,000+800",075 型首舰。,medium,types/amphibious-assault/index.html
+sanantonio,圣安东尼奥号,USS San Antonio (LPD-17),美国,船坞登陆舰,2005,25000,208,32,22,41000,0,2 艘 LCAC，700 陆战队员,约 400,隐身两栖运输舰。,high,types/amphibious-transport/index.html
+kunlunshan,昆仑山号,Kunlunshan (998),中国,船坞登陆舰,2007,25000,210,28,22,,0,4 艘气垫艇，约 800 陆战队员,约 300,071 型首舰。,medium,types/amphibious-transport/index.html
+lst542,LST-542 级,USS LST-542,美国,坦克登陆舰,1943,4080,100,15.2,11.6,1700,0,20 辆坦克/200 名士兵,约 110,"二战标准坦克登陆舰，建造 1,000 多艘。",high,types/landing-craft/index.html
+lcac,LCAC,Landing Craft Air Cushion,美国,气垫登陆艇,1986,180,26.8,14.3,40,,0,60 t 装备/180 名士兵,约 5,气垫登陆艇，可越过滩头障碍。,high,types/landing-craft/index.html
+nautilus,鹦鹉螺号,USS Nautilus (SSN-571),美国,攻击核潜艇,1954,4000,97.5,8.4,23,,0,6 具 533 mm 鱼雷管,约 105,世界第一艘核动力潜艇。,high,types/ssn/index.html
+virginia,弗吉尼亚号,USS Virginia (SSN-774),美国,攻击核潜艇,2004,7900,114.9,10.3,25,,12,4 具 533 mm 鱼雷管，12 单元 VLS,约 135,多任务攻击核潜艇。,high,types/ssn/index.html
+ohio_ssbn,俄亥俄号（SSBN）,USS Ohio (SSBN-726),美国,弹道导弹核潜艇,1981,18750,170.7,12.8,25,,24,24×三叉戟 II D5,约 155,美国海军 SSBN 主力。,high,types/ssbn/index.html
+type094,长征 9 号,Type 094,中国,弹道导弹核潜艇,2007,11000,135,12.5,20,,12,12×JL-2,约 120,中国第二代 SSBN，参数多未公开。,low,types/ssbn/index.html
+ohio_ssgn,俄亥俄号（SSGN）,USS Ohio (SSGN-726),美国,巡航导弹核潜艇,2006,18750,170.7,12.8,25,,154,154×战斧,约 155,由 SSBN 改装，配备 154 枚战斧巡航导弹的 SSGN。,high,types/ssgn/index.html
+oscar,奥斯卡 II 级,Oscar II-class,苏联,巡航导弹核潜艇,1980,19400,154,18.2,28,,24,24×P-700,约 107,苏联反航母巡航导弹核潜艇。,high,types/ssgn/index.html
+kilo,基洛级,Kilo-class,苏联,常规潜艇,1980,3100,73.8,9.9,17,5900,0,6 具 533 mm 鱼雷管,约 52,冷战出口最多的常规潜艇之一。,high,types/ssk/index.html
+type039a,039A 型,Type 039A,中国,常规潜艇,2006,3600,77.6,8.4,20,,0,6 具 533 mm 鱼雷管,约 65,中国 AIP 潜艇。,medium,types/ssk/index.html
+soryu,苍龙号,JS Sōryū (SS-501),日本,常规潜艇,2009,4200,84,9.1,20,,0,6 具 533 mm 鱼雷管,约 65,日本 AIP 潜艇，后期型改用锂电。,high,types/ssk/index.html
+frankcable,弗兰克·凯布尔号,USS Frank Cable (AS-40),美国,潜艇支援舰,1979,23000,200,26,18,,0,潜艇维修/补给,"约 1,500",美国海军潜艇母舰，驻关岛。,high,types/submarine-support/index.html
+type926,926 型,Type 926,中国,潜艇支援舰,2010,7600,112,19,18,,0,LR7 深潜救生艇,约 150,中国远洋潜艇救援船。,medium,types/submarine-support/index.html
+nusret,努斯雷特号,Nusret,土耳其,布雷舰,1911,365,40,7.5,15,,0,40 枚水雷,约 50,1915 年达达尼尔海峡布雷，改变战役走向。,high,types/minelayer/index.html
+avenger,复仇者号,USS Avenger (MCM-1),美国,扫雷舰,1987,1312,68,12,14,2400,0,猎雷声呐/遥控潜器,约 80,美国海军玻璃钢扫雷/猎雷舰。,high,types/mcm/index.html
+hunt,亨特号,HMS Hunt (M31),英国,猎雷舰,1980,750,60,9.8,15,3000,0,猎雷声呐/海狐 ROV,约 45,英国猎雷舰。,high,types/mcm/index.html
+sacramento,萨克拉门托号,USS Sacramento (AOE-1),美国,补给舰,1964,53000,241,32.6,26,100000,0,燃油/弹药/干货,约 600,第一型快速战斗支援舰。,high,types/replenishment/index.html
+johnlewis,约翰·刘易斯号,USNS John Lewis (T-AO-205),美国,补给舰,2022,49850,227,32.4,20,,0,燃油补给,约 125,美国海军新一代舰队油船。,high,types/replenishment/index.html
+hulunlake,呼伦湖号,Hulun Lake (901),中国,补给舰,2017,45000,241,31,25,,0,燃油/弹药/干货,约 200,901 型首舰，中国航母编队补给核心。,medium,types/replenishment/index.html
+mercy,仁慈号,USNS Mercy (T-AH-19),美国,医院船,1986,69360,272,32.2,17.5,24000,0,"1,000 张病床，12 间手术室","约 1,200",美国海军最大医院船之一。,high,types/hospital/index.html
+peaceark,和平方舟号,Peace Ark (866),中国,医院船,2008,14300,178,24,18,,0,300 张病床，8 间手术室,约 400,中国海军医院船。,high,types/hospital/index.html
+impeccable,无瑕号,USNS Impeccable (T-AGOS-23),美国,侦察船,2001,5368,86,29,12,,0,被动声呐阵列,约 50,美国海军海洋监视船。,high,types/surveillance/index.html
+type815a,815A 型,Type 815A,中国,侦察船,2014,6000,130,16,20,,0,电子侦察/雷达,约 200,中国电子侦察船。,medium,types/surveillance/index.html
+healy,希利号,USCGC Healy (WAGB-20),美国,破冰船,1999,16700,128,25,17,75000,0,1.4 m 破冰，实验室,约 125,美国海岸警卫队最大破冰船。,high,types/icebreaker/index.html
+xuelong2,雪龙 2 号,Xue Long 2,中国,破冰船,2019,14000,122.5,22.3,15,23000,0,1.5 m 破冰，双向破冰,约 90,中国首艘自主建造极地科考破冰船。,high,types/icebreaker/index.html
+cherokee,切罗基号,USS Cherokee (AT-66),美国,拖船,1939,1235,62,11.7,16,3000,0,60 t 拖力,约 85,二战美国远洋拖船。,high,types/tug/index.html
+chiker,尼古拉·奇克尔号,Nikolay Chiker,俄罗斯,拖船,1989,4700,92,18.2,18,10000,0,100 t 拖力,约 50,俄罗斯远洋救援拖船。,high,types/tug/index.html
+zhenghe,郑和号,Zheng He (81),中国,训练舰,1987,6000,132,15.8,18,,0,训练舱室/直升机平台,约 200+200,中国第一艘专用远洋训练舰。,high,types/training/index.html
+zeus,宙斯号,USNS Zeus (T-ARC-7),美国,布缆船,1984,10000,158,23,12,,0,深海布缆/埋设,约 100,美国海军唯一专用布缆船。,high,types/cable/index.html
+bobhope,鲍勃·霍普号,USNS Bob Hope (T-AKR-300),美国,运输舰,1998,62000,290,32.3,24,48000,0,滚装/300 辆坦克,约 30,美国大型中速滚装船。,high,types/transport/index.html
+nortonsound,诺顿湾号,USS Norton Sound (AVM-1),美国,试验舰,1944,13000,165,21,20,,0,导弹试验设备,约 500,美国海军著名导弹试验舰。,high,types/test-target/index.html
+savage,萨维奇号,USS Savage (DER-386),美国,靶船,1943,1400,93,11.2,21,6000,0,靶船,约 200,退役后作为靶船，1981 年被击沉。,high,types/test-target/index.html

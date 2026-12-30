@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>对比系统 · 舰船发展史</title>
+<meta name="description" content="65 艘 1900 年后代表舰的排水量、航速、功率与垂发对比">
+<link rel="stylesheet" href="assets/css/style.css"></head>
+<body><header class="site-header"><div class="header-inner">
+<a class="brand" href="index.html"><b>舰船发展史</b><span>SHIP HISTORY</span></a>
+<button class="nav-toggle" aria-label="菜单">菜单</button><nav class="nav">
+<a href="index.html">舰船发展史</a>
+<a href="types/index.html">现代舰种</a>
+<a href="fleets/index.html">著名舰队</a>
+<a href="ancient/index.html">古船</a>
+<a href="navies/index.html">国家海军</a>
+<a href="compare.html" class="active">对比系统</a>
+<a href="gallery/index.html">总图包</a>
+<a href="methodology.html">研究方法</a>
+</nav></div></header><main><section class="compare-page"><div class="wrap">
+<div class="kicker">COMPARE · 65 SHIPS</div><h1 class="display" style="margin:12px 0 8px">对比系统</h1>
+<p class="lede">选 2–4 艘 1900 年后的代表舰，比较排水量、舰长、航速、推进功率和垂发单元。表格可搜索、按国家/舰种筛选、点表头排序；点击行选中。1900 年前的胜利号、莫尼特号、定远号等在<a href="ancient/index.html">古船页</a>单独对比。</p>
+<div class="compare-controls">
+<input id="q" type="search" placeholder="搜索舰名 / 国家 / 舰种 / 关键词">
+<select id="country"><option value="all">全部国家</option><option value="中国">中国</option><option value="俄罗斯">俄罗斯</option><option value="土耳其">土耳其</option><option value="德国">德国</option><option value="日本">日本</option><option value="法国">法国</option><option value="瑞典">瑞典</option><option value="美国">美国</option><option value="苏联">苏联</option><option value="英国">英国</option></select>
+<select id="type"><option value="all">全部舰种</option><option value="battleship">战列舰</option><option value="battlecruiser">战列巡洋舰</option><option value="cruiser">巡洋舰</option><option value="destroyer">驱逐舰</option><option value="frigate">护卫舰</option><option value="corvette">轻型护卫舰</option><option value="missile-boat">导弹艇</option><option value="torpedo-patrol">鱼雷艇与巡逻艇</option><option value="carrier">航空母舰</option><option value="amphibious-assault">两栖攻击舰</option><option value="amphibious-transport">船坞登陆舰与两栖运输舰</option><option value="landing-craft">坦克登陆舰与登陆艇</option><option value="ssn">攻击核潜艇</option><option value="ssbn">弹道导弹核潜艇</option><option value="ssgn">巡航导弹核潜艇</option><option value="ssk">常规潜艇</option><option value="submarine-support">潜艇支援与救援船</option><option value="minelayer">布雷舰</option><option value="mcm">扫雷舰与猎雷舰</option><option value="replenishment">补给舰与舰队油船</option><option value="hospital">医院船</option><option value="surveillance">电子侦察与测量船</option><option value="icebreaker">破冰船与极地船</option><option value="tug">拖船与港务勤务船</option><option value="training">训练舰</option><option value="cable">布缆船与海洋工程船</option><option value="transport">运输舰与预置舰</option><option value="test-target">试验舰与靶船</option></select>
+<button class="btn" id="clear">清空选择</button>
+<span class="muted">显示 <b id="shown">0</b> / <b id="total">0</b> · 已选 <b id="selcount">0</b></span>
+</div>
+<div class="compare-table-wrap"><table class="compare-table"><thead><tr>
+<th data-k="name">舰名</th><th data-k="country">国家</th><th data-k="type">舰种</th><th data-k="year">年代</th>
+<th data-k="disp">排水量</th><th data-k="length">舰长</th><th data-k="speed">航速</th><th data-k="power">功率</th>
+<th data-k="vls">垂发</th><th data-k="arm">武备/载机</th><th data-k="confidence">置信度</th>
+</tr></thead><tbody id="tbody"></tbody></table></div>
+<div class="compare-panel"><h2>选中舰艇对比</h2><div class="hint">点击表格行选择 2–4 艘；条形图按全表最大值归一化，只用于直观比较，不是性能评分。</div><div class="bars" id="bars"></div><div class="notes" id="notes"></div></div>
+<p class="image-credit">数据为公开资料整理；中国/俄罗斯部分潜艇、导弹艇参数未公开，标 low 或“约”。口径见 <a href="methodology.html">研究方法</a>。</p>
+</div></section>
+<script src="assets/data/ships.js"></script><script src="assets/js/compare.js"></script></main><footer class="footer"><div class="wrap footer-inner">
+<div><b>舰船发展史</b><br>从桨帆到核动力，从 8 吨登陆艇到 10 万吨航母。<br>公开资料整理 · 静态站点 · 离线可读</div>
+<div>版本 2026-12-14<br><a href="methodology.html">数据口径与来源</a> · <a href="types/index.html">舰种图谱</a> · <a href="sponsor.html">赞助</a></div>
+</div></footer><script src="assets/js/site.js"></script></body></html>
